@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/scheduleFragmentB"
+        android:icon="@drawable/bottomnavigation_schedule"
+        android:title="@string/bottomnavigation_schedule"
+        app:showAsAction="ifRoom"
+        />
+
+    <item
+        android:id="@+id/marksFragmentB"
+        android:icon="@drawable/bottomnavigation_marks"
+        android:title="Журнал"
+        app:showAsAction="ifRoom"
+        />
+
+    <item
+        android:id="@+id/tasks_menu"
+        android:icon="@drawable/bottomnavigation_tasks"
+        android:title="@string/bottomnavigation_tasks"
+        app:showAsAction="ifRoom"
+        />
+
+    <item
+        android:id="@+id/profile_menu"
+        android:icon="@drawable/appbar_profile"
+        android:title="Профиль"
+        app:showAsAction="ifRoom"
+        />
+
+</menu>
